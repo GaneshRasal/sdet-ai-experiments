@@ -1,0 +1,12 @@
+{
+  "name": "sdet-ai-experiments",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Hands-on AI experiments for SDET workflows in JavaScript, Playwright, and BDD",
+  "scripts": {
+    "exp:01": "node experiments/01-spec-to-gherkin/run.js"
+  },
+  "dependencies": {
+    "dotenv": "^16.4.5"
+  }
+}
