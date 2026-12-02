@@ -1,0 +1,6 @@
+Endpoint: POST /v1/payments/{id}/void
+Body: { "reason": string (optional, max 100 chars) }
+Header: Idempotency-Key (required)
+Rule 1: Void is allowed only when payment status is "authorized" and no partial or full capture has occurred.
+Rule 2: Once voided, the payment cannot be captured or refunded.
+Rule 3: Reusing the same Idempotency-Key with the exact same payload returns the original void response.

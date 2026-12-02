@@ -1,0 +1,5 @@
+Endpoint: POST /v1/payments/{id}/capture
+Body: { "amount": integer (minor units, optional), "currency": "INR" | "USD" }
+Header: Idempotency-Key (required)
+Rule 1: Capture amount if provided must be > 0 and <= authorized amount of an authorized payment.
+Rule 2: Reusing the same Idempotency-Key with the exact same payload returns the original capture result.
